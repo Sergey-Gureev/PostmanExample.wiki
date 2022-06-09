@@ -1,1 +1,2 @@
-Welcome to the PostmanExample wiki!
+Hi this a small example how to write auto-test/requests in Postman.   
+by the way, here I work with postman functions such as import/collections
