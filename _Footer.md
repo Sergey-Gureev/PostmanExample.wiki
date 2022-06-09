@@ -1,1 +1,1 @@
-* - sometimes swagger have bugs and worked not like in Requirements/Documentation 
+\* - sometimes swagger have bugs and worked not like in Requirements/Documentation 
